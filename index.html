@@ -8,7 +8,15 @@
   </head>
   <body>
     <canvas id="canvas"></canvas>
-    <div class="exp-wraper" id="expBar"></div>
+    <div class="ctrl-bar">
+      <div class="voice-bar">
+        <button type="button" class="exp-btn" id="speakBtn">说话</button>
+        <button type="button" class="exp-btn" id="stopBtn" disabled>打断</button>
+        <button type="button" class="exp-btn" id="micBtn">麦打断: 关</button>
+        <span class="voice-tip" id="voiceTip">空闲</span>
+      </div>
+      <div class="exp-wraper" id="expBar"></div>
+    </div>
 
     <!-- cubism core 不能直接 npm 引入，放 public 里用 script 加载 -->
     <script src="./lib/live2dcubismcore.min.js"></script>

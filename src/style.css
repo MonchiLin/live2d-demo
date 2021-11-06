@@ -16,12 +16,27 @@ html, body {
   height: 100%;
 }
 
-/* 下面随便放一排按钮切表情 */
-.exp-wraper {
+/* 下面随便放两排按钮，上面控语音打断，下面切表情 */
+.ctrl-bar {
   position: fixed;
   bottom: 15px;
   left: 50%;
   transform: translateX(-50%);
+  text-align: center;
+  white-space: nowrap;
+}
+
+.voice-bar {
+  margin-bottom: 6px;
+}
+
+.voice-tip {
+  margin-left: 6px;
+  font-size: 12px;
+  color: #666;
+}
+
+.exp-wraper {
   white-space: nowrap;
 }
 
@@ -33,6 +48,16 @@ html, body {
   background: #f5f5f5;
   color: #333;
   cursor: pointer;
+}
+
+.exp-btn:hover {
+  background: #e6e6e6;
+}
+
+.exp-btn:disabled {
+  color: #aaa;
+  background: #fafafa;
+  cursor: not-allowed;
 }
 
 .exp-btn.active {
